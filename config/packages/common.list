@@ -16,3 +16,4 @@
 
 ## Openlist —— 网盘挂载
 clone https://github.com/sbwml/luci-app-openlist2.git package/openlist
+clone https://github.com/kenzok8/openwrt-honk.git package/honk
