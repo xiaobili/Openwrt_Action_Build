@@ -12,9 +12,9 @@
 #   sparse openwrt-23.05 https://github.com/coolsnowwolf/luci package/applications/luci-app-adguardhome applications/luci-app-adguardhome
 
 
-# drop mosdns and v2ray-geodata packages that come with the source
-run find ./ | grep Makefile | grep v2ray-geodata | xargs rm -f
-run find ./ | grep Makefile | grep mosdns | xargs rm -f
+## drop mosdns and v2ray-geodata packages that come with the source
+# run find ./ | grep Makefile | grep v2ray-geodata | xargs rm -f
+# run find ./ | grep Makefile | grep mosdns | xargs rm -f
 
-clone https://github.com/sbwml/luci-app-mosdns package/mosdns v5
-clone https://github.com/sbwml/v2ray-geodata package/v2ray-geodata
+# clone https://github.com/sbwml/luci-app-mosdns package/mosdns v5
+# clone https://github.com/sbwml/v2ray-geodata package/v2ray-geodata
