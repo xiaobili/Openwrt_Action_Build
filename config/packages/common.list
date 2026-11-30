@@ -19,4 +19,4 @@ clone https://github.com/sbwml/luci-app-openlist2.git package/openlist
 clone https://github.com/kenzok8/openwrt-honk.git package/honk
 
 ## Honk -- 代理工具
-clone https://github.com/daeuniverse/openwrt-packages package/honk
+clone https://github.com/kenzok8/openwrt-honk.git package/honk
