@@ -10,7 +10,7 @@ name: X86_64 Combined LEDE & ImmortalWrt FULL (Parallel)
 on:
   workflow_dispatch:
   schedule:
-    - cron: 0 10 * * *
+    - cron: 0 6 * * *
 
 permissions:
   contents: write
